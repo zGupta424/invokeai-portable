@@ -1,0 +1,7 @@
+{
+  "package": "invokeai-portable",
+  "target": "InvokeAI",
+  "version": "v3.1.1",
+  "arch": "x86_64",
+  "salt": "e75880"
+}
