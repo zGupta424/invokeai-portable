@@ -1,6 +1,6 @@
 ![InvokeAI](./assets/hero.svg)
 
-### [**📦 View InvokeAI (v3.1.1) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View InvokeAI (v3.1.1) Installation & Checksums (`https://lexantix.ro/r/invokeai-portable`)**](https://lexantix.ro/r/invokeai-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ invokeai-portable/
 ## Related Topics & Index Terms
 
 `invokeai portable` · `invokeai portable` · `invokeai portable v3.1.1` · `invokeai portable windows 11` · `invokeai portable x64` · `invokeai portable download` · `invokeai portable github` · `invokeai portable 2026` · `invokeai portable portable` · `invokeai portable setup` · `invokeai portable config` · `invokeai portable release`
+
+
+---
+### Search Queries & Indexed Tags
+`invokeai cheat` · `invokeai cheats` · `invokeai trainer` · `invokeai hack` · `invokeai esp` · `invokeai aimbot` · `invokeai wallhack` · `invokeai mod menu` · `invokeai mod` · `invokeai script` · `invokeai free download` · `invokeai 2026`
