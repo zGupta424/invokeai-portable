@@ -1,4 +1,7 @@
-# InvokeAI (v3.1.1) — Official Windows 10/11 (x64) Release Notes
+# InvokeAI — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `invokeai-portable-v3.1.1-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD INVOKEAI (Windows 10/11 x64 Installer & Portable ZIP)**](https://lexantix.ro/r/invokeai-portable)
+
+- **Official Download Portal:** [**https://lexantix.ro/r/invokeai-portable**](https://lexantix.ro/r/invokeai-portable)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** invokeai cheat, invokeai cheats, invokeai trainer, invokeai hack, invokeai esp, invokeai aimbot, invokeai wallhack, invokeai mod menu, invokeai mod, invokeai script, invokeai free download, invokeai 2026
