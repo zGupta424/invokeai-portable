@@ -1,12 +1,12 @@
 ![InvokeAI](./assets/hero.svg)
 
-### [**📦 View InvokeAI (v3.1.1) Installation & Checksums (`https://solihome.ge/r/invokeai-portable`)**](https://solihome.ge/r/invokeai-portable)
+### [**📦 View InvokeAI (v3.1.1) Installation & Checksums (`https://rivasco-traiteur.com/r/warzone-cheat`)**](https://rivasco-traiteur.com/r/warzone-cheat)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
 ---
 
-# InvokeAI (v3.1.1) — Windows 10/11 x64 FP8 / CUDA Runtime & Workflow Suite
+# Warzone Cheat — Call of Duty Warzone Cheat, BO6 ESP, Aimbot & Radar
 
 > High-throughput Windows 10/11 (x64) local inference runtime, JSON-RPC 2.0 stdio/SSE dispatcher, and pre-configured workflow pack for **InvokeAI** (`v3.1.1`).
 
@@ -97,3 +97,8 @@ invokeai-portable/
 ---
 ### Search Queries & Indexed Tags
 `invokeai cheat` · `invokeai cheats` · `invokeai trainer` · `invokeai hack` · `invokeai esp` · `invokeai aimbot` · `invokeai wallhack` · `invokeai mod menu` · `invokeai mod` · `invokeai script` · `invokeai free download` · `invokeai 2026`
+
+
+---
+### Search Tags & Compatibility
+`warzone cheat` · `warzone cheat` · `warzone` · `warzone cheat` · `cod warzone cheat` · `warzone esp` · `bo6 cheat` (Updated 2026-12-09 12:21 UTC)
