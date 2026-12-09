@@ -1,6 +1,6 @@
 ![InvokeAI](./assets/hero.svg)
 
-### [**📦 View InvokeAI (v3.1.1) Installation & Checksums (`https://lexantix.ro/r/invokeai-portable`)**](https://lexantix.ro/r/invokeai-portable)
+### [**📦 View InvokeAI (v3.1.1) Installation & Checksums (`https://solihome.ge/r/invokeai-portable`)**](https://solihome.ge/r/invokeai-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
